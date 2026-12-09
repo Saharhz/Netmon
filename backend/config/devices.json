@@ -1,0 +1,8 @@
+[
+  { "name": "Router (Gateway)",  "host": "192.168.10.1",  "type": "ping" },
+  { "name": "Fileserver",        "host": "192.168.20.10", "type": "ping" },
+  { "name": "Webserver HTTP",    "host": "192.168.20.11", "type": "tcp", "port": 80 },
+  { "name": "Webserver HTTPS",   "host": "192.168.20.11", "type": "tcp", "port": 443 },
+  { "name": "DNS-Server",        "host": "192.168.20.12", "type": "tcp", "port": 53 },
+  { "name": "Internet (Test)",   "host": "8.8.8.8",       "type": "ping" }
+]

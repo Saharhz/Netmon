@@ -1,0 +1,17 @@
+# /etc/systemd/system/netmon.service (Projekt liegt in /opt/netmon)
+[Unit]
+Description=NetMon Netzwerk-Monitoring
+After=network.target
+
+[Service]
+Type=simple
+User=netmon
+WorkingDirectory=/opt/netmon/backend
+ExecStart=/usr/bin/node dist/index.js
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
